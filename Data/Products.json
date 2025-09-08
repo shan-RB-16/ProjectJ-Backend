@@ -1,0 +1,74 @@
+[{
+    "name": "A 🤪 For You!",
+    "price": 246.67,
+    "description": "A 🤪 For You!..",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/1.jpg"
+      },
+      {
+        "image": "/images/products/2.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Shan",
+    "stock": 5
+  },
+  {
+    "name": "A 🤪 For You!222",
+    "price": 150.32,
+    "description": "A 🤪 For You!222d",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/2.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Flipkart",
+    "stock": 9
+  },
+  {
+    "name": "A 🤪 For You!333",
+    "price": 440.57,
+    "description": "A 🤪 For You!3d",
+    "ratings": 2,
+    "images": [
+      {
+        "image": "/images/products/3.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Ebay",
+    "stock": 9
+  },
+  {
+    "name": "A 🤪 For You!4",
+    "price": 250.45,
+    "description": "A 🤪 For You!4d",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/6.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Ebay",
+    "stock": 9
+  },
+  
+  {
+    "name": "A 🤪 For You!55",
+    "price": 15.46,
+    "description": "A 🤪 For You!55d",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/4.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Amazon",
+    "stock": 4
+  }]
