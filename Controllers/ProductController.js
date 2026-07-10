@@ -1,26 +1,14 @@
 const ProductModel=require('../Models/ProductModel');
 
 
-//GET Products API-/apiv1/products
-// exports.getProducts=async(req,res,next)=>{
-//     const query = req.query.keyword?{name:{
-//     $regex:req.query.keyword,
-//     $options:'i'
-// } }:{}
 
-// const products= await ProductModel.find(query);
-// res.json({
-//     success:true,
-//     products
-// })
-// }
 
 const Product = require("../Models/ProductModel");
 
 // GET /api/v1/products
 exports.getProducts = async (req, res, next) => {
   try {
-    // If query contains ?keyword=something → search by product name
+    
     const query = req.query.keyword
       ? {
           name: {
